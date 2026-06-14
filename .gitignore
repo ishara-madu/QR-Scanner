@@ -1,0 +1,29 @@
+# Gradle files
+.gradle/
+build/
+/*/build/
+app/build/
+release/
+/*/release/
+app/release/
+
+# Web folder (only to be tracked in gh-pages branch)
+web/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Built artifacts
+*.apk
+*.ap_
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
