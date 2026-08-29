@@ -2,7 +2,7 @@ plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
     id("org.jetbrains.kotlin.plugin.compose")
-    id("org.jetbrains.kotlin.kapt")
+    id("com.google.devtools.ksp")
 }
 
 import java.util.Properties
@@ -22,14 +22,14 @@ val adAppOpenUnitId = localProperties.getProperty("ad.appopen.unit.id") ?: "ca-a
 
 android {
     namespace = "com.pixeleye.qrscanner"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "com.pixeleye.qrscanner"
         minSdk = 26
-        targetSdk = 35
-        versionCode = 3
-        versionName = "1.2"
+        targetSdk = 36
+        versionCode = 4
+        versionName = "1.3"
 
         resourceConfigurations.add("en")
 
@@ -128,7 +128,7 @@ dependencies {
     val roomVersion = "2.6.1"
     implementation("androidx.room:room-runtime:$roomVersion")
     implementation("androidx.room:room-ktx:$roomVersion")
-    kapt("androidx.room:room-compiler:$roomVersion")
+    ksp("androidx.room:room-compiler:$roomVersion")
 
     // ZXing for QR Generation
     implementation("com.google.zxing:core:3.5.3")
